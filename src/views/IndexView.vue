@@ -1,5 +1,5 @@
 <template>
-    
+    <h1>IndexView</h1>
 </template>
 
 <script setup>

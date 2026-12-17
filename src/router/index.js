@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
 const IndexView = ()=>import('@/views/IndexView.vue')
+const testView = ()=>import('@/views/testView.vue')
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -10,6 +11,13 @@ const router = createRouter({
       component:IndexView,
       meta:{
         title:'首页'
+      }
+    },
+    {
+      path:'/test',
+      component:testView,
+      meta:{
+        title:'测试'
       }
     },
     {
