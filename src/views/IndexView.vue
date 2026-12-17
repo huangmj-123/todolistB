@@ -1,5 +1,5 @@
 <template>
-    <h1>IndexView</h1>
+    <h1>这是一个求和函数</h1>
 </template>
 
 <script setup>
