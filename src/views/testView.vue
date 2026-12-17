@@ -81,7 +81,11 @@ const clearFinished = ()=>{
 }
 .title h2{
   margin:0;
-  color:red;
+
+
+
+  color:blue;
+
 }
 .tip{
   color:#888;
