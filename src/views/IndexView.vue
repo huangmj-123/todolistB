@@ -1,5 +1,5 @@
 <template>
-    <h1>这是一个求和函数666</h1>
+    <h1>这是一个求和函数666777</h1>
 </template>
 
 <script setup>
